@@ -1,0 +1,97 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: script.tv.show.nextaired\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Days ahead to show"
+msgstr ""
+
+msgctxt "#32002"
+msgid "How far ahead the upcoming list looks, in days."
+msgstr ""
+
+msgctxt "#32003"
+msgid "Background update interval (hours)"
+msgstr ""
+
+msgctxt "#32004"
+msgid "How often the service re-checks TVMaze for new episode dates."
+msgstr ""
+
+msgctxt "#32005"
+msgid "Include ended/cancelled shows"
+msgstr ""
+
+msgctxt "#32006"
+msgid "Also check shows Kodi marks as ended. Off is faster and usually right."
+msgstr ""
+
+msgctxt "#32007"
+msgid "Include shows you have not watched yet"
+msgstr ""
+
+msgctxt "#32008"
+msgid "Include library shows with no watched episodes in the guide."
+msgstr ""
+
+msgctxt "#32100"
+msgid "Matching & notifications"
+msgstr ""
+
+msgctxt "#32101"
+msgid "Match by title when no IMDb/TheTVDB id"
+msgstr ""
+
+msgctxt "#32102"
+msgid "Fall back to a careful title+year search on TVMaze when a show has no usable id. Ambiguous matches are left unmatched rather than guessed."
+msgstr ""
+
+msgctxt "#32103"
+msgid "Notify me about shows airing today"
+msgstr ""
+
+msgctxt "#32104"
+msgid "Show one notification per day listing today's episodes, after the background update."
+msgstr ""
+
+msgctxt "#32105"
+msgid "Debug logging"
+msgstr ""
+
+msgctxt "#32200"
+msgid "Diagnostics"
+msgstr ""
+
+msgctxt "#32201"
+msgid "Refresh now"
+msgstr ""
+
+msgctxt "#32202"
+msgid "Re-scan the library and re-check every show on TVMaze."
+msgstr ""
+
+msgctxt "#32203"
+msgid "Match report"
+msgstr ""
+
+msgctxt "#32204"
+msgid "Show which shows matched, which did not, and why."
+msgstr ""
+
+msgctxt "#32300"
+msgid "Next Aired guide"
+msgstr ""
+
+msgctxt "#32301"
+msgid "Open guide"
+msgstr ""
+
+msgctxt "#32302"
+msgid "Close"
+msgstr ""

@@ -1,0 +1,14 @@
+0.1.1 (2026-12-17)
+- Context-menu entry on TV show/season/episode items: shows the next
+  episode for that show, with a shortcut into the full guide. Works in
+  any skin, no need to dig through the Add-ons section.
+
+0.1.0 (2026-12-16)
+- First release. Modern replacement for the old Python 2 / TheTVDB v1
+  TV Show - Next Aired add-on.
+- Matches the Kodi TV library to TVMaze by IMDb/TheTVDB id with a
+  title+year fallback that refuses ambiguous matches.
+- Airing today / next 7 days / next N days / running-without-date listings
+  as a native Kodi directory (Estuary-friendly, no skin mods).
+- Background service with paced requests, per-show error isolation,
+  match report, and classic NextAired.* window properties.
